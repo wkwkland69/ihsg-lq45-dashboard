@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHSG & LQ45 Monitor</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', Arial, sans-serif;
+            background: #fff;
+            color: #232323;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+            box-sizing: border-box;
+        }
+        .dashboard {
+            width: 100%;
+            max-width: 480px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+        .subtitle {
+            font-size: 0.9rem;
+            color: #666;
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        .section {
+            width: 100%;
+        }
+        .section h2 {
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+            border-left: 4px solid #3b82f6;
+            padding-left: 0.5rem;
+        }
+        .chart-container {
+            width: 100%;
+            min-height: 400px;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+        }
+        .note {
+            font-size: 0.8rem;
+            color: #888;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 1.2rem; }
+            .subtitle { font-size: 0.8rem; }
+            .chart-container { min-height: 350px; }
+            iframe { height: 350px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <h1>IHSG & LQ45 Monitor</h1>
+        <div class="subtitle">Update harian sebelum market buka (08:00 WIB)</div>
+
+        <div class="section">
+            <h2>Indeks Harga Saham Gabungan (IHSG)</h2>
+            <div class="chart-container">
+                <!-- TradingView Widget IHSG -->
+                <iframe src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_ihsg&amp;symbol=IDX:COMPOSITE&amp;interval=D&amp;hidesidetoolbar=1&amp;symboledit=1&amp;saveimage=0&amp;toolbarbg=f1f3f6&amp;studies=[]&amp;theme=light&amp;style=1&amp;timezone=Asia/Jakarta&amp;withdateranges=1&amp;hideideas=1&amp;studies_overrides={}&amp;overrides={}&amp;utm_source=&amp;utm_medium=widget_new&amp;utm_campaign=chart&amp;locale=id" style="width:100%;height:100%;border:none;"></iframe>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Indeks LQ45</h2>
+            <div class="chart-container">
+                <!-- TradingView Widget LQ45 -->
+                <iframe src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_lq45&amp;symbol=IDX:LQ45&amp;interval=D&amp;hidesidetoolbar=1&amp;symboledit=1&amp;saveimage=0&amp;toolbarbg=f1f3f6&amp;studies=[]&amp;theme=light&amp;style=1&amp;timezone=Asia/Jakarta&amp;withdateranges=1&amp;hideideas=1&amp;studies_overrides={}&amp;overrides={}&amp;utm_source=&amp;utm_medium=widget_new&amp;utm_campaign=chart&amp;locale=id" style="width:100%;height:100%;border:none;"></iframe>
+            </div>
+        </div>
+
+        <div class="note">
+            Dashboard ini menampilkan chart live dari TradingView.<br>
+            Untuk detail saham LQ45 individu, klik simbol di chart.
+        </div>
+    </div>
+</body>
+</html>
